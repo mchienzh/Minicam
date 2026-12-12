@@ -1,0 +1,42 @@
+name: MyPlugin
+version: 1.0.0
+main: vn.myplugin.MyPlugin
+api-version: '26.4'
+author: MyPlugin
+description: Admin menu, economy, shop, spawn protection and basic anti-abuse alerts.
+commands:
+  mp:
+    description: Main MyPlugin command
+    usage: /mp <menu|give|reload|set|add|take>
+    aliases: [myplugin]
+  admin:
+    description: Open the MyPlugin admin menu
+    usage: /admin
+  money:
+    description: Check your balance or another player's balance
+    usage: /money [player]
+  pay:
+    description: Pay another player
+    usage: /pay <player> <amount>
+  shop:
+    description: Open the MyPlugin shop
+    usage: /shop
+permissions:
+  myplugin.admin:
+    description: Full MyPlugin administration access
+    default: op
+  myplugin.menu:
+    description: Open the MyPlugin menu
+    default: true
+  myplugin.economy:
+    description: Use economy commands
+    default: true
+  myplugin.economy.admin:
+    description: Manage player balances
+    default: op
+  myplugin.bypass:
+    description: Bypass MyPlugin spawn protection and anti-abuse checks
+    default: op
+  myplugin.alerts:
+    description: Receive anti-abuse alerts
+    default: op

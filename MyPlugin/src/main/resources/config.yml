@@ -1,0 +1,39 @@
+settings:
+  menu-item:
+    material: COMPASS
+    name: "&b&lMyPlugin Menu"
+    give-on-first-join: true
+  economy:
+    starting-balance: 100.0
+    currency-symbol: "$"
+    max-pay-amount: 1000000.0
+  protection:
+    enabled: true
+    # Protects a radius around each world's spawn. Set to 0 to disable.
+    spawn-radius:  16
+  anti-abuse:
+    enabled: true
+    # Alert staff only; no automatic bans or kicks.
+    block-break-alert-threshold-per-second: 12
+  shop:
+    items:
+      bread:
+        material: BREAD
+        name: "&eBread"
+        amount: 8
+        price: 12.0
+      torch:
+        material: TORCH
+        name: "&6Torches"
+        amount: 16
+        price: 20.0
+      iron:
+        material: IRON_INGOT
+        name: "&fIron Ingot"
+        amount: 1
+        price: 35.0
+      golden_apple:
+        material: GOLDEN_APPLE
+        name: "&6Golden Apple"
+        amount: 1
+        price: 150.0
