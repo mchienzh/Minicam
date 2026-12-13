@@ -3,17 +3,17 @@ settings:
     material: COMPASS
     name: "&b&lMyPlugin Menu"
     give-on-first-join: true
+    keep-on-join: true
   economy:
     starting-balance: 100.0
     currency-symbol: "$"
     max-pay-amount: 1000000.0
   protection:
     enabled: true
-    # Protects a radius around each world's spawn. Set to 0 to disable.
-    spawn-radius:  16
+    spawn-radius: 16
+    protect-interactions: true
   anti-abuse:
     enabled: true
-    # Alert staff only; no automatic bans or kicks.
     block-break-alert-threshold-per-second: 12
   shop:
     items:
@@ -37,3 +37,53 @@ settings:
         name: "&6Golden Apple"
         amount: 1
         price: 150.0
+  antixray:
+    enabled: true
+    # Ores are replaced in outgoing chunk/block packets until the player is close enough.
+    reveal-radius: 12.0
+    fake-block: STONE
+    fake-blocks:
+      - STONE
+      - ANDESITE
+      - DIORITE
+      - GRANITE
+      - TUFF
+    mask-block-updates: true
+    # Names without the minecraft: prefix. Include both stone and deepslate variants.
+    ores:
+      - coal_ore
+      - deepslate_coal_ore
+      - copper_ore
+      - deepslate_copper_ore
+      - iron_ore
+      - deepslate_iron_ore
+      - gold_ore
+      - deepslate_gold_ore
+      - redstone_ore
+      - deepslate_redstone_ore
+      - lit_redstone_ore
+      - deepslate_lit_redstone_ore
+      - lapis_ore
+      - deepslate_lapis_ore
+      - diamond_ore
+      - deepslate_diamond_ore
+      - emerald_ore
+      - deepslate_emerald_ore
+      - nether_gold_ore
+      - nether_quartz_ore
+      - ancient_debris
+  anticheat:
+    enabled: true
+    # Conservative packet heuristics; punishment remains OFF until tested on the live server.
+    max-movement-packets-per-second: 80
+    base-horizontal-speed: 6.0
+    horizontal-burst-tolerance: 0.22
+    airborne-hover-ticks: 40
+    max-attacks-per-second: 24
+    max-player-reach: 3.7
+    alert-vl: 4
+    kick-vl: 0
+    ban-vl: 0
+    automatic-kick-enabled: false
+    automatic-ban-enabled: false
+    automatic-ban-duration-ms: 1800000

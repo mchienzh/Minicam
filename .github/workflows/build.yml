@@ -1,4 +1,4 @@
-name: Build MyPlugin
+name: Build MyPlugin 2.0.0-dev
 on:
   workflow_dispatch:
   push:
@@ -22,5 +22,5 @@ jobs:
       - name: Upload JAR
         uses: actions/upload-artifact@v4
         with:
-          name: MyPlugin-1.0.0
-          path: build/libs/MyPlugin-1.0.0.jar
+          name: MyPlugin-2.0.0-dev
+          path: build/libs/MyPlugin-2.0.0-dev.jar
