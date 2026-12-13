@@ -1,0 +1,124 @@
+settings:
+  menu-item:
+    material: COMPASS
+    name: "&b&lMyPlugin Menu"
+    give-on-first-join: true
+    keep-on-join: true
+  economy:
+    starting-balance: 100.0
+    currency-symbol: "$"
+    max-pay-amount: 1000000.0
+  protection:
+    enabled: true
+    spawn-radius: 16
+    protect-interactions: true
+  anti-abuse:
+    enabled: true
+    block-break-alert-threshold-per-second: 12
+  shop:
+    items:
+      bread:
+        material: BREAD
+        name: "&eBread"
+        amount: 8
+        price: 12.0
+      torch:
+        material: TORCH
+        name: "&6Torches"
+        amount: 16
+        price: 20.0
+      iron:
+        material: IRON_INGOT
+        name: "&fIron Ingot"
+        amount: 1
+        price: 35.0
+      golden_apple:
+        material: GOLDEN_APPLE
+        name: "&6Golden Apple"
+        amount: 1
+        price: 150.0
+  sell:
+    # Price per single item. Any item with a price here can be sold, whatever its name, enchantments or damage
+    # (all sell at the same price). Shulker boxes and bundles are sold WITH their contents, which are destroyed.
+    prices:
+      COBBLESTONE: 0.2
+      OAK_LOG: 1.5
+      COAL: 2.0
+      COPPER_INGOT: 3.0
+      IRON_INGOT: 8.0
+      GOLD_INGOT: 12.0
+      REDSTONE: 2.0
+      LAPIS_LAZULI: 3.0
+      QUARTZ: 3.0
+      EMERALD: 60.0
+      DIAMOND: 80.0
+      WHEAT: 1.0
+      CARROT: 0.8
+      POTATO: 0.8
+      BREAD: 1.0
+      BONE: 0.7
+      STRING: 0.8
+      GUNPOWDER: 2.0
+      ENDER_PEARL: 15.0
+      ENCHANTED_BOOK: 30.0
+      DIAMOND_SWORD: 150.0
+      DIAMOND_PICKAXE: 250.0
+  auction:
+    duration-days: 7
+    min-price: 1.0
+    max-price: 1000000000.0
+    # Active listings per player. expanded/premium come from the myplugin.ah.expanded / myplugin.ah.premium permissions.
+    limits:
+      default: 5
+      expanded: 10
+      premium: 25
+  antixray:
+    enabled: true
+    # Ores are replaced in outgoing chunk/block packets until the player is close enough.
+    reveal-radius: 12.0
+    fake-block: STONE
+    fake-blocks:
+      - STONE
+      - ANDESITE
+      - DIORITE
+      - GRANITE
+      - TUFF
+    mask-block-updates: true
+    # Names without the minecraft: prefix. Include both stone and deepslate variants.
+    ores:
+      - coal_ore
+      - deepslate_coal_ore
+      - copper_ore
+      - deepslate_copper_ore
+      - iron_ore
+      - deepslate_iron_ore
+      - gold_ore
+      - deepslate_gold_ore
+      - redstone_ore
+      - deepslate_redstone_ore
+      - lit_redstone_ore
+      - deepslate_lit_redstone_ore
+      - lapis_ore
+      - deepslate_lapis_ore
+      - diamond_ore
+      - deepslate_diamond_ore
+      - emerald_ore
+      - deepslate_emerald_ore
+      - nether_gold_ore
+      - nether_quartz_ore
+      - ancient_debris
+  anticheat:
+    enabled: true
+    # Conservative packet heuristics; punishment remains OFF until tested on the live server.
+    max-movement-packets-per-second: 80
+    base-horizontal-speed: 6.0
+    horizontal-burst-tolerance: 0.22
+    airborne-hover-ticks: 40
+    max-attacks-per-second: 24
+    max-player-reach: 3.7
+    alert-vl: 4
+    kick-vl: 0
+    ban-vl: 0
+    automatic-kick-enabled: false
+    automatic-ban-enabled: false
+    automatic-ban-duration-ms: 1800000
