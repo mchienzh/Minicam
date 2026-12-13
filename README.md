@@ -113,3 +113,4 @@ not overwrite an existing config file.
 The CI workflow compiles with Java 25. A successful artifact upload is not a substitute
 for live server testing, and no claim of production readiness is made by this development
 build. See `THIRD-PARTY-NOTICES.md` and `LICENSE` for embedded-library licensing.
+\n\n## Runtime dependency fix\n\nGson is included explicitly as an implementation dependency before Shadow relocation. This fixes missing relocated `vn.myplugin.internal.libs.gson.Gson` when PacketEvents initializes. Build the Shadow JAR (`gradle clean shadowJar` or `gradle clean build`) and install only the shaded JAR without the `-unshaded` classifier.\n

@@ -16,6 +16,8 @@ dependencies {
     compileOnly("io.papermc.paper:paper-api:26.4.build.+")
     // PacketEvents is embedded and relocated into MyPlugin.jar; the server does not need it separately.
     implementation("com.github.retrooper:packetevents-spigot:2.15.0")
+    // PacketEvents references Gson at runtime; include it explicitly before Shadow relocation.
+    implementation("com.google.code.gson:gson:2.13.1")
     implementation("org.xerial:sqlite-jdbc:3.50.3.0")
 }
 

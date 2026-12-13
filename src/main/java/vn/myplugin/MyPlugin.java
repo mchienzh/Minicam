@@ -64,7 +64,8 @@ public final class MyPlugin extends JavaPlugin implements Listener {
             PacketEvents.getAPI().load();
             packetEventsReady = true;
         } catch (Throwable error) {
-            getLogger().severe("Could not load the embedded packet engine: " + error.getMessage());
+            getLogger().log(java.util.logging.Level.SEVERE,
+                    "Could not load the embedded packet engine. Check shaded runtime dependencies.", error);
         }
     }
 
@@ -83,7 +84,8 @@ public final class MyPlugin extends JavaPlugin implements Listener {
             PacketEvents.getAPI().getEventManager().registerListener(antiXray);
             PacketEvents.getAPI().getEventManager().registerListener(packetAntiCheat);
         } catch (Throwable error) {
-            getLogger().severe("Could not initialize packet engine: " + error.getMessage());
+            getLogger().log(java.util.logging.Level.SEVERE,
+                    "Could not initialize packet engine.", error);
             getServer().getPluginManager().disablePlugin(this);
             return;
         }
